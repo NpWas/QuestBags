@@ -1,0 +1,9 @@
+## Interface: 16001
+## Title: QuestBags
+## Notes: Which items in your bags a quest in your log needs, and which are left over from quests that aren't in your log (done, dropped) and can be deleted. A window (/questbags), marks in Baganator's bags, a tooltip line and a chat line.
+## Version: 1.0.1
+## OptionalDeps: QuestieDB, Questie, Baganator
+## SavedVariables: QuestBagsDB
+
+Items.lua
+QuestBags.lua
